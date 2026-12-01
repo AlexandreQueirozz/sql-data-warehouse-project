@@ -1,4 +1,4 @@
-# Data Warehouse and Analytics Project
+# SQL Data Warehouse Project
 
 ---
 

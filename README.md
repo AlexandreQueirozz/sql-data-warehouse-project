@@ -1,7 +1,5 @@
 # Data Warehouse and Analytics Project
 
-> **Credits:** this project was built by following the SQL Data Warehouse course by [Data With Baraa](https://github.com/DataWithBaraa/sql-data-warehouse-project). It uses the same datasets, architecture and approach as the original.
-
 ---
 
 ## 🏗️ Data Architecture
@@ -58,7 +56,6 @@ These insights empower stakeholders with key business metrics, enabling strategi
 ## 📂 Repository Structure
 
 ```
-├── 00_setup/    # Setup guide
 ├── datasets/    # Source CSV files (ERP and CRM)
 ├── docs/        # Diagrams, data catalog and naming conventions
 ├── scripts/     # SQL scripts (init, bronze, silver, gold)
@@ -70,3 +67,4 @@ These insights empower stakeholders with key business metrics, enabling strategi
 ## 🛡️ License
 
 This project is licensed under the [MIT License](LICENSE). The original work is © Baraa Khatib Salkini; see the LICENSE file.
+> **Credits:** this project was built by following the SQL Data Warehouse course by [Data With Baraa](https://github.com/DataWithBaraa/sql-data-warehouse-project). It uses the same datasets, architecture and approach as the original.
